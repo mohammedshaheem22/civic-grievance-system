@@ -14,7 +14,7 @@ export default function Navbar() {
         <Link href="/" className="serif text-xl font-bold tracking-wide">
           Civic<span className="text-green-400">Voice</span>
         </Link>
-        <div className="flex flex-wrap items-center gap-5 text-sm">
+        <div className="flex flex-wrap items-center gap-3 text-sm">
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-green-300 transition-colors">
               {l.label}

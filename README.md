@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# CivicVoice: Public Grievance and Civic Issue Reporting System
 
-## Getting Started
+Community Project (BCS308P1), VTU. Sahyadri College of Engineering & Management, Mangaluru, 2026-27.
 
-First, run the development server:
+A web application for reporting civic issues (potholes, streetlight failures, drainage and garbage problems) and tracking them until they are resolved.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Features
+- Citizens report complaints with details, category, location and a photo, and receive a unique tracking ID
+- Complaint tracking with five stages: Submitted, Verified, Assigned, In Progress, Resolved
+- Administrator dashboard to verify complaints, set priority, assign departments and update progress
+- Department officials see and update only the complaints assigned to them
+- Category-wise, area-wise and status-wise reports with CSV export
+- Responsive design for computers and mobile browsers
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
+Next.js, React, Tailwind CSS, Supabase (PostgreSQL and storage), deployed on Vercel.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Run Locally
+1. Clone the repository and run `npm install`
+2. Create `.env.local` with:
+3. Run `npm run dev` and open http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Demo Staff Logins
+| Role | Username | Password |
+|---|---|---|
+| Administrator | admin | admin123 |
+| Roads official | roads | roads123 |
 
-## Learn More
+## SDG Mapping
+SDG 11 (Sustainable Cities and Communities) and SDG 16 (Peace, Justice and Strong Institutions).
 
-To learn more about Next.js, take a look at the following resources:
+## Team
+Mohammed Shaheem (4SF25CS128), S Chethan Raj (4SF25CS166), Prajwal B S (4SF25CS252)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Guide: Mrs. Aparna Krishnan, Assistant Professor, Department of CSE
